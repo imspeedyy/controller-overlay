@@ -1,0 +1,189 @@
+{
+  "model": "ps5",
+  "design": "standard",
+  "size": [
+    476,
+    395
+  ],
+  "base": "base/body.png",
+  "color_masks": {
+    "body": {
+      "primary": "masks/body/primary.png",
+      "secondary": "masks/body/secondary.png"
+    },
+    "parts": {
+      "l1": "masks/parts/l1.png",
+      "r1": "masks/parts/r1.png",
+      "lower_left": "masks/parts/lower_left.png",
+      "lower_right": "masks/parts/lower_right.png",
+      "ps": "masks/parts/ps.png",
+      "touchpad": "masks/parts/touchpad.png",
+      "stick_surround_l": "masks/parts/stick_surround_l.png",
+      "stick_surround_r": "masks/parts/stick_surround_r.png"
+    }
+  },
+  "parts": {
+    "dpad": {
+      "up": "parts/dpad/up.png",
+      "down": "parts/dpad/down.png",
+      "left": "parts/dpad/left.png",
+      "right": "parts/dpad/right.png",
+      "backing": "parts/dpad/backing.png"
+    },
+    "face": {
+      "triangle": "parts/face/triangle.png",
+      "square": "parts/face/square.png",
+      "circle": "parts/face/circle.png",
+      "cross": "parts/face/cross.png"
+    },
+    "bumpers": {
+      "l1": "parts/bumpers/l.png",
+      "r1": "parts/bumpers/r.png"
+    },
+    "triggers": {
+      "l2": "parts/triggers/l.png",
+      "r2": "parts/triggers/r.png"
+    },
+    "small": {
+      "create": "parts/small/create.png",
+      "options": "parts/small/options.png"
+    },
+    "system": {
+      "ps": "parts/system/ps.png"
+    },
+    "touchpad": {
+      "pad": "parts/touchpad/pad.png"
+    },
+    "sticks": {
+      "wells": {
+        "l": "sticks/wells/l.png",
+        "r": "sticks/wells/r.png"
+      },
+      "caps": {
+        "l": "sticks/caps/l.png",
+        "r": "sticks/caps/r.png"
+      }
+    }
+  },
+  "pressed": {
+    "dpad": "pressed/dpad/",
+    "face": "pressed/face/",
+    "bumpers": "pressed/bumpers/",
+    "triggers": "pressed/triggers/",
+    "small": "pressed/small/",
+    "system": "pressed/system/ps.png",
+    "touchpad": "pressed/touchpad/pad.png",
+    "sticks": {
+      "l": "pressed/sticks/l3.png",
+      "r": "pressed/sticks/r3.png"
+    }
+  },
+  "slots": {
+    "face": {
+      "triangle": [
+        390,
+        132
+      ],
+      "square": [
+        354,
+        167
+      ],
+      "circle": [
+        426,
+        168
+      ],
+      "cross": [
+        390,
+        203
+      ]
+    },
+    "dpad": {
+      "up": [
+        76,
+        129,
+        26,
+        28
+      ],
+      "down": [
+        77,
+        177,
+        26,
+        28
+      ],
+      "left": [
+        52,
+        154,
+        28,
+        26
+      ],
+      "right": [
+        104,
+        154,
+        28,
+        26
+      ]
+    },
+    "sticks": {
+      "l": [
+        165,
+        234
+      ],
+      "r": [
+        316,
+        234
+      ]
+    },
+    "triggers": {
+      "l": [
+        58,
+        19,
+        63,
+        59
+      ],
+      "r": [
+        359,
+        19,
+        63,
+        59
+      ]
+    },
+    "bumpers": {
+      "l": [
+        60,
+        78,
+        62,
+        16
+      ],
+      "r": [
+        360,
+        78,
+        62,
+        16
+      ]
+    },
+    "touchpad": [
+      148,
+      96,
+      184,
+      90
+    ],
+    "small": {
+      "create": [
+        120,
+        98,
+        14,
+        30
+      ],
+      "options": [
+        346,
+        98,
+        14,
+        30
+      ]
+    },
+    "system": [
+      240,
+      233
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "model": "ps4",
+  "design": "standard",
+  "size": [
+    409,
+    302
+  ],
+  "fixed_parts": {
+    "left_stick_well": "parts/wells/l.png",
+    "right_stick_well": "parts/wells/r.png",
+    "triggers": "parts/triggers/"
+  },
+  "moving": {
+    "left_stick": "parts/sticks/l.png",
+    "right_stick": "parts/sticks/r.png"
+  },
+  "pressed_overlays": "overlays/",
+  "slots": {
+    "face": {
+      "triangle": [
+        299,
+        95
+      ],
+      "square": [
+        272,
+        123
+      ],
+      "circle": [
+        333,
+        123
+      ],
+      "cross": [
+        300,
+        151
+      ]
+    },
+    "dpad": {
+      "up": [
+        87,
+        110,
+        17,
+        22
+      ],
+      "down": [
+        87,
+        151,
+        17,
+        22
+      ],
+      "left": [
+        66,
+        130,
+        22,
+        17
+      ],
+      "right": [
+        108,
+        130,
+        22,
+        17
+      ]
+    },
+    "sticks": {
+      "l": [
+        140,
+        175
+      ],
+      "r": [
+        270,
+        175
+      ]
+    },
+    "triggers": {
+      "l": [
+        56,
+        11,
+        60,
+        52
+      ],
+      "r": [
+        294,
+        11,
+        60,
+        52
+      ]
+    },
+    "bumpers": {
+      "l": [
+        112,
+        65,
+        20,
+        20
+      ],
+      "r": [
+        294,
+        65,
+        20,
+        20
+      ]
+    },
+    "touchpad": [
+      138,
+      56,
+      133,
+      80
+    ],
+    "small": {
+      "create": [
+        112,
+        71,
+        13,
+        20
+      ],
+      "options": [
+        296,
+        71,
+        13,
+        20
+      ]
+    },
+    "system": [
+      204,
+      179
+    ]
+  }
+}

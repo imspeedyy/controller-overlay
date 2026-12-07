@@ -1,0 +1,174 @@
+{
+  "model": "ps5",
+  "design": "standard",
+  "size": [
+    492,
+    342
+  ],
+  "base": "base/body.png",
+  "color_masks": {},
+  "parts": {
+    "dpad": {
+      "up": "parts/dpad/up.png",
+      "down": "parts/dpad/down.png",
+      "left": "parts/dpad/left.png",
+      "right": "parts/dpad/right.png",
+      "backing": "parts/dpad/backing.png"
+    },
+    "face": {
+      "triangle": "parts/face/triangle.png",
+      "square": "parts/face/square.png",
+      "circle": "parts/face/circle.png",
+      "cross": "parts/face/cross.png"
+    },
+    "bumpers": {
+      "l1": "parts/bumpers/l.png",
+      "r1": "parts/bumpers/r.png"
+    },
+    "triggers": {
+      "l2": "parts/triggers/l.png",
+      "r2": "parts/triggers/r.png"
+    },
+    "small": {
+      "create": "parts/small/create.png",
+      "options": "parts/small/options.png"
+    },
+    "system": {
+      "ps": "parts/system/ps.png"
+    },
+    "touchpad": {
+      "pad": "parts/touchpad/pad.png"
+    },
+    "sticks": {
+      "wells": {
+        "l": "sticks/wells/l.png",
+        "r": "sticks/wells/r.png"
+      },
+      "caps": {
+        "l": "sticks/caps/l.png",
+        "r": "sticks/caps/r.png"
+      }
+    }
+  },
+  "pressed": {
+    "dpad": "pressed/dpad/",
+    "face": "pressed/face/",
+    "bumpers": "pressed/bumpers/",
+    "triggers": "pressed/triggers/",
+    "small": "pressed/small/",
+    "system": "pressed/system/ps.png",
+    "touchpad": "pressed/touchpad/pad.png",
+    "sticks": {
+      "l": "pressed/sticks/l3.png",
+      "r": "pressed/sticks/r3.png"
+    }
+  },
+  "slots": {
+    "face": {
+      "triangle": [
+        398,
+        45
+      ],
+      "square": [
+        358,
+        81
+      ],
+      "circle": [
+        434,
+        82
+      ],
+      "cross": [
+        398,
+        118
+      ]
+    },
+    "dpad": {
+      "up": [
+        86,
+        59,
+        24,
+        26
+      ],
+      "down": [
+        86,
+        111,
+        24,
+        26
+      ],
+      "left": [
+        62,
+        85,
+        26,
+        24
+      ],
+      "right": [
+        111,
+        85,
+        26,
+        24
+      ]
+    },
+    "sticks": {
+      "l": [
+        164,
+        155
+      ],
+      "r": [
+        320,
+        155
+      ]
+    },
+    "triggers": {
+      "l": [
+        62,
+        0,
+        57,
+        48
+      ],
+      "r": [
+        373,
+        0,
+        57,
+        48
+      ]
+    },
+    "bumpers": {
+      "l": [
+        125,
+        45,
+        28,
+        28
+      ],
+      "r": [
+        350,
+        45,
+        28,
+        28
+      ]
+    },
+    "touchpad": [
+      142,
+      17,
+      211,
+      91
+    ],
+    "small": {
+      "create": [
+        124,
+        56,
+        12,
+        19
+      ],
+      "options": [
+        357,
+        56,
+        12,
+        19
+      ]
+    },
+    "system": [
+      240,
+      178
+    ]
+  }
+}

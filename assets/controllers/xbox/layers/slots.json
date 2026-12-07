@@ -1,0 +1,126 @@
+{
+  "model": "xbox",
+  "design": "standard",
+  "size": [
+    402,
+    343
+  ],
+  "fixed_parts": {
+    "left_stick_well": "parts/wells/l.png",
+    "right_stick_well": "parts/wells/r.png",
+    "triggers": "parts/triggers/"
+  },
+  "moving": {
+    "left_stick": "parts/sticks/l.png",
+    "right_stick": "parts/sticks/r.png"
+  },
+  "pressed_overlays": "overlays/",
+  "slots": {
+    "face": {
+      "triangle": [
+        304,
+        121
+      ],
+      "square": [
+        276,
+        150
+      ],
+      "circle": [
+        331,
+        151
+      ],
+      "cross": [
+        304,
+        179
+      ]
+    },
+    "dpad": {
+      "up": [
+        156,
+        207,
+        19,
+        24
+      ],
+      "down": [
+        156,
+        247,
+        19,
+        24
+      ],
+      "left": [
+        135,
+        227,
+        24,
+        18
+      ],
+      "right": [
+        177,
+        227,
+        24,
+        18
+      ]
+    },
+    "sticks": {
+      "l": [
+        100,
+        154
+      ],
+      "r": [
+        255,
+        219
+      ]
+    },
+    "triggers": {
+      "l": [
+        64,
+        8,
+        63,
+        66
+      ],
+      "r": [
+        278,
+        8,
+        63,
+        66
+      ]
+    },
+    "bumpers": {
+      "l": [
+        103,
+        76,
+        50,
+        16
+      ],
+      "r": [
+        249,
+        76,
+        50,
+        16
+      ]
+    },
+    "touchpad": [
+      179,
+      91,
+      47,
+      61
+    ],
+    "small": {
+      "create": [
+        149,
+        124,
+        17,
+        17
+      ],
+      "options": [
+        235,
+        124,
+        17,
+        17
+      ]
+    },
+    "system": [
+      202,
+      112
+    ]
+  }
+}
